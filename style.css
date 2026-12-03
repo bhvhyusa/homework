@@ -1,0 +1,133 @@
+body {
+    background: saddlebrown;
+}
+
+.p-1 {
+    font-family:"Raleway", sans-serif ;
+    font-size: 55px;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+
+}
+
+.menu-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    font-size: 30px;
+    color:white;
+   font-family:  "Raleway", sans-serif;
+
+
+}
+
+.menu-div h1 {
+    display: flex;
+    font-size: 27px;
+    background: sandybrown;
+    width:300px;
+    border-radius: 50px;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.menu-div a  {
+    color:white;
+    text-decoration: none;
+    font-size:40px;
+    font-family: "Raleway", sans-serif;
+}
+
+img {
+    height:400px;
+    width:600px;
+}
+ h1 {
+     display: flex;
+    justify-content: center;
+    padding-top:20px;
+    font-weight:bold;
+    font-family: "Raleway", sans-serif;
+    color:white;
+
+}
+
+
+.about-us {
+     padding-left: 20px;
+    padding-right: 20px;
+}
+
+.about-div {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.about-div p {
+    font-size: 25px;
+padding-top:7px;
+    font-family: "Raleway", sans-serif;
+color:white;
+
+}
+
+.dishes-div img {
+    height:350px;
+    width: 350px;
+
+
+
+}
+
+.dishes-div {
+    gap:100px;
+    display: flex;
+   align-items: center;
+}
+
+.dishes-p {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    font-size: 15px;
+    font-family:"Raleway", sans-serif; ;
+    gap:23px;
+    color:white;
+    font-weight: bold;
+}
+
+.btn {
+    background:sandybrown;
+border-radius:12px;
+width: 25%;
+height:55px;
+color:white;
+border: none;
+    font-size: 20px;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
+textarea {
+    background:sandybrown;
+     border-radius: 15px;
+
+
+}
+
+.komments-div {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
